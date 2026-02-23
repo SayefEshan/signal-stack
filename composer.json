@@ -1,0 +1,38 @@
+{
+    "name": "signalstack/laravel",
+    "description": "Laravel SDK for SignalStack error logging",
+    "version": "1.0.0",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SignalStack\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SignalStack\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SignalStack\\Laravel\\SignalStackServiceProvider"
+            ],
+            "aliases": {
+                "SignalStack": "SignalStack\\Laravel\\Facades\\SignalStack"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
